@@ -1,4 +1,5 @@
 # Direct Ollama Chatbot: A Python chatbot that communicates directly with a locally running Gemma 3 LLM using the Ollama Python library
+# ollama = Direct communication with local Ollama.
 
 import ollama
 
