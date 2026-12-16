@@ -1,10 +1,16 @@
+#Chatbot using a locally hosted Gemma LLM via Ollama.
+
+from langchain_ollama import ChatOllama
+
+llm = ChatOllama(model="gemma3:270m")
+
 def bot(message):
-    answers = 'bot: I am a bot, how can I help you?'
-    return answers
+    response = llm.invoke(message)
+    return response.content
 
 def main():
-    user_input = input('ask me anything: ')
-    print(bot(user_input))
+    user_input = input("Ask me anything: ")
+    print("Bot:", bot(user_input))
 
 if __name__ == "__main__":
     main()
