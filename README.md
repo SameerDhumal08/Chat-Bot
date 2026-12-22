@@ -89,6 +89,12 @@ Used LangChain's `ChatOllama` wrapper to interact with the local Gemma model.
 
 <img width="1719" height="923" alt="image" src="https://github.com/user-attachments/assets/01343d91-1f3c-4eca-8275-bd3ee34c004a" />
 
+### 4. Connected to Weather MCP to get real time weather
+
+<img width="1832" height="921" alt="image" src="https://github.com/user-attachments/assets/ceccd168-caee-4abc-9a12-1d85d14ff639" />
+
+<img width="761" height="702" alt="image" src="https://github.com/user-attachments/assets/8f5b3f7c-b0b1-47c4-bb27-54f90307d244" />
+
 ## How to Run the Project
 
 ### Step 1: Install dependencies
