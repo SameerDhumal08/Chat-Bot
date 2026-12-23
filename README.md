@@ -95,6 +95,15 @@ Used LangChain's `ChatOllama` wrapper to interact with the local Gemma model.
 
 <img width="761" height="702" alt="image" src="https://github.com/user-attachments/assets/8f5b3f7c-b0b1-47c4-bb27-54f90307d244" />
 
+### 5. Frontend using Streamlite
+
+<img width="1890" height="954" alt="image" src="https://github.com/user-attachments/assets/20c52b28-58e7-495d-bf29-fd0e0d95b7cb" />
+
+### 6. Frontend using ReactJs
+
+<img width="1713" height="961" alt="image" src="https://github.com/user-attachments/assets/c569b178-4569-4763-b293-9fe28450f763" />
+
+
 ## How to Run the Project
 
 ### Step 1: Install dependencies
