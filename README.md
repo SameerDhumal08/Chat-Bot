@@ -101,7 +101,7 @@ Used LangChain's `ChatOllama` wrapper to interact with the local Gemma model.
 
 ### 6. Frontend using ReactJs
 
-<img width="1713" height="961" alt="image" src="https://github.com/user-attachments/assets/c569b178-4569-4763-b293-9fe28450f763" />
+<<img width="1395" height="907" alt="image" src="https://github.com/user-attachments/assets/cc5bd4f5-7212-470b-bd8e-31173dc62908" />
 
 
 ## How to Run the Project
